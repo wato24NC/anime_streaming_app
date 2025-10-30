@@ -22,3 +22,66 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# =========================
+# 🌸 FLUTTER (frontend)
+# =========================
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/build/
+frontend/ios/
+frontend/android/
+frontend/.metadata
+frontend/.idea/
+frontend/pubspec.lock
+frontend/.vscode/
+frontend/test/
+frontend/web/.dart_tool/
+
+# Flutter generated files
+**/*.lock
+**/.gradle/
+**/.pub-cache/
+**/.fvm/
+
+# =========================
+# ☕ SPRING BOOT (backend)
+# =========================
+backend/target/
+backend/.idea/
+backend/.vscode/
+backend/.project
+backend/.classpath
+backend/.settings/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/mvnw
+backend/mvnw.cmd
+
+# Logs
+backend/*.log
+backend/logs/
+
+# Temporary files
+backend/tmp/
+backend/.DS_Store
+backend/.env
+
+# =========================
+# 🧰 GLOBAL
+# =========================
+*.iml
+*.class
+*.jar
+*.war
+*.ear
+*.swp
+*.swo
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+node_modules/
